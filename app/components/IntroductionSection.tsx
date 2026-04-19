@@ -15,33 +15,32 @@ export default function IntroductionSection() {
           style={{ backgroundColor: "#777" }}
         />
         <p className="text-sm text-gray-400 leading-relaxed mb-10 max-w-lg">
-          Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
-          eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad
-          minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip
-          ex ea commodo consequat. Duis aute irure dolor in reprehenderit in
-          voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur
-          sint occaecat cupidatat non proident, sunt in culpa qui officia
-          deserunt
+          I am a Product Manager who bridges the gap between complex engineering and high-level business strategy. Coming from an Indian Air Force family, I spent my childhood moving across different parts of India, which made me highly versatile and adept at connecting with people from all walks of life. This background, combined with a Computer Engineering degree and an MBA, allows me to craft customer-centric Go-To-Market (GTM) strategies that are both visionary and technically feasible. As a Product Manager with a Computer Engineering background and an MBA from IIM Mumbai, I specialize in the intersection of business logic and technical architecture. I have a proven track record of building high impact platforms and driving growth, such as scaling leads by 40x through data driven roadmaps. My goal is to help organizations bridge the communication gap between stakeholders and engineering teams to deliver scalable, efficient digital solutions.
         </p>
 
         <div className="grid grid-cols-2 gap-8">
           <div>
-            <h3 className="text-base font-semibold mb-3">About Me</h3>
+            <h3 className="text-base font-semibold mb-3">About</h3>
             <p className="text-sm text-gray-400 leading-relaxed">
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
-              eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
-              enim ad minim veniam, quis nostrud exercitation ullamco laboris
-              nisi ut aliquip ex ea commodo
+              I am a product leader who thrives on solving complex problems with code and strategy. With experience at firms like JM Financial and TCS, I have managed the full product lifecycle for everything from internal CRMs to global treasury systems.
             </p>
           </div>
           <div>
-            <h3 className="text-base font-semibold mb-3">About Portfolio</h3>
-            <p className="text-sm text-gray-400 leading-relaxed">
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
-              eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
-              enim ad minim veniam, quis nostrud exercitation ullamco laboris
-              nisi ut aliquip ex ea commodo
-            </p>
+            <h3 className="text-base font-semibold mb-3">Project Domains</h3>
+            <ul className="text-sm text-gray-400 leading-relaxed space-y-2">
+              {[
+                "Fintech, e-commerce and consulting",
+                "Growth & Martech Transformation",
+                "Digital Onboarding Platform",
+                "Customer Relationship Management",
+                "AI, workflow automation, agentic AI",
+              ].map((item) => (
+                <li key={item} className="flex items-start gap-2">
+                  <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-white shrink-0" />
+                  {item}
+                </li>
+              ))}
+            </ul>
           </div>
         </div>
       </div>

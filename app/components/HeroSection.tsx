@@ -25,7 +25,7 @@ export default function HeroSection() {
       >
         {/* Horizontal rule */}
         <div
-          className="hidden md:block absolute top-1/3 right-0 left-1/2"
+          className="hidden md:block absolute top-1/3 right-0 left-1/3"
           style={{ height: "1px", backgroundColor: "#555" }}
         />
 
@@ -35,13 +35,11 @@ export default function HeroSection() {
         >
           My
           <br />
-          Portfolio
+          Strategy
         </h1>
 
         <p className="text-sm text-gray-400 max-w-md mb-10 leading-relaxed">
-          Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
-          eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad
-          minim veniam, quis nostrud
+          I specialize in building scalable digital platforms that transform complex technical challenges into seamless user experiences. From launching product from scratch to scaling qualified leads by 100x, I bridge the gap between business vision and engineering execution.
         </p>
 
         <div className="flex items-center gap-6">
